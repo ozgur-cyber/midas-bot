@@ -1,6 +1,8 @@
 python-telegram-bot==20.7
-apscheduler==3.10.4
+APScheduler==3.10.4
 matplotlib==3.8.2
 pytz==2023.3.post1
-tefas-crawler==0.1
-requests
+requests==2.32.3
+pandas==2.2.2
+numpy==1.26.4
+tefas-crawler==0.3.4
